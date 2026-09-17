@@ -33,6 +33,6 @@ void eratos_sieve(const int MAX)
 
 int main()
 {
-    eratos_sieve(120);
+    eratos_sieve(500);
     return 0;
 }
