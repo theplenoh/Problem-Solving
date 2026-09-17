@@ -26,7 +26,7 @@ void eratos_sieve(const int MAX)
         }
     }
 
-    for(i=0; i<10; i++)
+    for(i=0; i<pIdx; i++)
         printf("%d ", primes[i]);
     puts("");
 }
